@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Forgive Me?</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #ffd1dc;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        .container {
+            background-color: #fff5f7;
+            padding: 40px;
+            border-radius: 15px;
+            text-align: center;
+            width: 90%;
+            max-width: 600px;
+            border: 6px solid #ffb6c1;
+            position: relative;
+            box-shadow: 0 5px 15px rgba(255, 182, 193, 0.3);
+        }
+
+        h1 {
+            color: #ff69b4;
+            font-size: 2.5rem;
+            margin: 30px 0;
+            text-shadow: 1px 1px 2px rgba(255, 105, 180, 0.2);
+        }
+
+        .buttons {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin-top: 40px;
+            position: relative;
+        }
+
+        button {
+            padding: 12px 45px;
+            background-color: #ffb6c1;
+            color: #d4365c;
+            border: 2px solid #ff69b4;
+            border-radius: 10px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 3px 5px rgba(255, 105, 180, 0.2);
+            transition: all 0.3s;
+        }
+
+        button:hover {
+            background-color: #ffc0cb;
+            transform: translateY(-2px);
+        }
+
+        #yesBtn:hover {
+            transform: scale(1.1);
+        }
+
+        #screen2, #screen3 {
+            display: none;
+        }
+        
+        .heart-decoration {
+            position: absolute;
+            color: #ffb6c1;
+            font-size: 20px;
+            opacity: 0.6;
+            z-index: -1;
+        }
+
+        .plea-message {
+            color: #ff69b4;
+            font-size: 1.8rem;
+            margin: 20px 0;
+            font-weight: bold;
+            text-align: center;
+            animation: bounce 1s infinite;
+        }
+
+        .cry-message {
+            color: #228b22;
+            font-size: 1.6rem;
+            margin: 20px 0;
+            font-weight: bold;
+            text-align: center;
+            animation: shake 0.5s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            25% { transform: translateX(-5px); }
+            75% { transform: translateX(5px); }
+        }
+    </style>
+</head>
+<body>
+    <div id="hearts-container"></div>
+
+    <div id="screen1" class="container">
+        <h1>Helloooooo👋🏻, I'm really sorryyyyy😔, will You forgive me🥺🥺?</h1>
+        <div id="pleaMessage1" class="plea-message" style="display: none;">Pleasseeeee🥺🥺</div>
+        <div class="buttons">
+            <button id="noBtn1">No</button>
+        </div>
+    </div>
+
+    <div id="screen2" class="container">
+        <h1>Helloooooo👋🏻, I'm really sorryyyyy😔, will You forgive me🥺🥺?</h1>
+        <div id="pleaMessage2" class="plea-message" style="display: none;">Pleasseeeee🥺🥺</div>
+        <div id="cryMessage" class="cry-message" style="display: none;">Am gonna cry😢😢, pleaseee🥺🥺</div>
+        <div class="buttons">
+            <button id="yesBtn">Yes</button>
+            <button id="noBtn2" style="position: relative;">No</button>
+        </div>
+    </div>
+
+    <div id="screen3" class="container">
+        <h1>I knew you would forgive me! 💗</h1>
+        <div class="apology-message" style="margin: 20px 0; text-align: left; font-size: 16px; line-height: 1.6; color: #d4365c; background-color: #fff; padding: 20px; border-radius: 10px; border: 1px solid #ffb6c1;">
+            <p>Haiiii, I want to sincerely apologize for the tensions I've created between us. I'm truly sorry for the lack of understanding I showed and for not giving enough value to the effort you were making to explain things to me. Looking back, I realize that instead of being patient and open, I let my own doubts and overthinking get in the way. I allowed myself to question whether you were genuinely busy or just avoiding me, and I now see how unfair that was to you.</p>
+            
+            <p>I admit that my suspicions had gone out of control, and that's what led us to this situation. I want you to know that I take full responsibility for my part in it, and I'm willing to work on myself so that I can be more understanding, more patient, and more trusting. I deeply value our connection, and it hurts me to think that my actions have made you feel misunderstood.</p>
+            
+            <p>Please know that my intention was never to hurt you, and I'm determined to learn from this mistake. I hope we can resolve this issue. I want us to move forward together.</p>
+            
+            <p style="text-align: center; font-weight: bold; margin-top: 20px;">Will you forgive me?</p>
+        </div>
+        <div class="buttons">
+            <button id="yesBtnFinal">Yes</button>
+            <button id="noBtnFinal">No</button>
+        </div>
+    </div>
+
+    <div id="screen4" class="container" style="display: none;">
+        <div style="text-align: center; font-size: 1.5rem; color: #ff69b4; margin-bottom: 20px; font-weight: bold; line-height: 1.4;">
+            YAYYYY :DD, You really do forgive me🥰🥰, ILOVEYOUSOMUCHHHH!!😘😘 I appreciate your forgiveness ☺️☺️ I promise I'll be more considerate and understanding for youuu 😉💕
+        </div>
+         <div class="tenor-gif-embed"
+          data-postid="21700259"  data-share-method="host data-aspect-ratio="1" data-width="100%">
+        <a
+        href="https://tenor.com/view/cat-jumpy-jump-gif-21700259">Cat Jumpy GIF</a> 
+        from <a
+        href="https://tenor.com/search/cat-gifs">Cat GIFs</a>
+        </div>
+        <script type="text/javascript" async src="https://tenor.com/embed.js">
+      w</script>
+
+    <script>
+        function addHearts() {
+            const heartsContainer = document.createElement('div');
+            heartsContainer.style.position = 'fixed';
+            heartsContainer.style.top = '0';
+            heartsContainer.style.left = '0';
+            heartsContainer.style.width = '100%';
+            heartsContainer.style.height = '100%';
+            heartsContainer.style.overflow = 'hidden';
+            heartsContainer.style.zIndex = '-1';
+            document.body.appendChild(heartsContainer);
+            
+            for (let i = 0; i < 20; i++) {
+                const heart = document.createElement('div');
+                heart.innerHTML = '💕';
+                heart.className = 'heart-decoration';
+                heart.style.position = 'absolute';
+                heart.style.left = Math.random() * 100 + 'vw';
+                heart.style.top = Math.random() * 100 + 'vh';
+                heart.style.opacity = Math.random() * 0.5;
+                heart.style.fontSize = Math.random() * 15 + 15 + 'px';
+                heartsContainer.appendChild(heart);
+            }
+        }
+
+        window.addEventListener('load', addHearts);
+
+        let noClickCount = 0;
+
+        document.getElementById('noBtn1').addEventListener('click', function() {
+            document.getElementById('pleaMessage1').style.display = 'block';
+            setTimeout(() => {
+                document.getElementById('screen1').style.display = 'none';
+                document.getElementById('screen2').style.display = 'block';
+            }, 1500);
+        });
+
+        document.getElementById('noBtn2').addEventListener('click', function() {
+            noClickCount++;
+            if (noClickCount >= 2) {
+                document.getElementById('cryMessage').style.display = 'block';
+                setTimeout(() => {
+                    document.getElementById('cryMessage').style.display = 'none';
+                }, 3000);
+            } else {
+                document.getElementById('pleaMessage2').style.display = 'block';
+                setTimeout(() => {
+                    document.getElementById('pleaMessage2').style.display = 'none';
+                }, 2000);
+            }
+        });
+
+        document.getElementById('yesBtn').addEventListener('click', function() {
+            document.getElementById('screen2').style.display = 'none';
+            document.getElementById('screen3').style.display = 'block';
+        });
+
+        document.getElementById('yesBtnFinal').addEventListener('click', function() {
+            document.getElementById('screen3').style.display = 'none';
+            document.getElementById('screen4').style.display = 'block';
+            setTimeout(() => {
+                const video = document.getElementById('finalVideo');
+                if (video) {
+                    video.muted = false;
+                    video.play();
+                }
+            }, 100);
+        });
+
+        document.getElementById('noBtnFinal').addEventListener('click', function() {
+            alert('I understand... I will continue to work on myself and hope you can forgive me someday. 💔');
+        });
+
+        document.getElementById('noBtn2').addEventListener('mouseover', function() {
+            const container = document.getElementById('screen2').getBoundingClientRect();
+            const maxX = container.width - 140;
+            const maxY = container.height - 60;
+            this.style.position = 'absolute';
+            this.style.left = Math.floor(Math.random() * maxX) + 'px';
+            this.style.top = Math.floor(Math.random() * maxY) + 'px';
+        });
+    </script>
+</body>
+</html>
